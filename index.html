@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Who Eats What — The Two-Player Dinner Game</title>
+<meta name="description" content="Two players pick a healthy dinner, play a mini-game, and the winner's dinner wins. Ingredients go to Walmart for pickup. Coming soon to Google Play.">
+<style>
+  :root{
+    --purple:#6a1b9a;
+    --purple-dark:#4a1270;
+    --purple-light:#9c4dcc;
+    --bg:#121016;
+    --surface:#1e1a28;
+    --surface-2:#282134;
+    --text:#f5f2fa;
+    --muted:#b9aed0;
+    --accent:#ffb74d;
+    --teal:#4db6ac;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.55;
+  }
+  header{
+    background:linear-gradient(180deg,var(--purple) 0%,var(--purple-dark) 100%);
+    padding:18px 20px;
+    position:sticky;top:0;z-index:10;
+    box-shadow:0 2px 12px rgba(0,0,0,.45);
+  }
+  .bar{
+    max-width:960px;margin:0 auto;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+  }
+  .logo{font-size:1.45rem;font-weight:800;letter-spacing:.3px}
+  .logo span{color:var(--accent)}
+  nav a{
+    color:#fff;text-decoration:none;font-weight:600;margin-left:22px;font-size:.98rem;
+  }
+  nav a:hover{text-decoration:underline}
+  .pill{
+    display:inline-block;background:rgba(255,255,255,.16);
+    border:1px solid rgba(255,255,255,.35);color:#fff;
+    padding:4px 12px;border-radius:999px;font-size:.78rem;font-weight:700;letter-spacing:.4px;
+  }
+  main{max-width:960px;margin:0 auto;padding:0 20px 64px}
+  .hero{text-align:center;padding:64px 10px 48px}
+  .hero h1{font-size:2.7rem;line-height:1.15;font-weight:850}
+  .hero h1 span{color:var(--accent)}
+  .hero p{color:var(--muted);font-size:1.2rem;max-width:620px;margin:18px auto 0}
+  .coming{
+    display:inline-block;margin-top:28px;background:var(--surface-2);
+    border:1px solid var(--purple-light);color:var(--text);
+    padding:10px 22px;border-radius:999px;font-weight:700;font-size:1rem;
+  }
+  section{margin-top:56px}
+  h2{font-size:1.7rem;font-weight:800;margin-bottom:10px}
+  h2 .emoji{margin-right:8px}
+  .sub{color:var(--muted);font-size:1.05rem;max-width:680px}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+  .step{
+    background:var(--surface);border:1px solid #352b4a;border-radius:16px;
+    padding:24px 20px;
+  }
+  .step .num{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:38px;height:38px;border-radius:50%;
+    background:var(--purple);color:#fff;font-weight:800;font-size:1.1rem;margin-bottom:12px;
+  }
+  .step h3{font-size:1.12rem;margin-bottom:6px}
+  .step p{color:var(--muted);font-size:.97rem}
+  .card{
+    background:var(--surface);border:1px solid #352b4a;border-radius:16px;
+    padding:28px 24px;margin-top:22px;
+  }
+  .card p{color:var(--muted);font-size:1.03rem}
+  .card p + p{margin-top:10px}
+  .card strong{color:var(--text)}
+  footer{
+    border-top:1px solid #2b2438;margin-top:64px;padding:28px 20px 40px;
+    text-align:center;color:var(--muted);font-size:.95rem;
+  }
+  footer a{color:var(--purple-light);text-decoration:none}
+  footer a:hover{text-decoration:underline}
+  @media (max-width:720px){
+    .steps{grid-template-columns:1fr}
+    .hero h1{font-size:2.1rem}
+    nav a{margin-left:14px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <div class="logo">Who Eats <span>What?</span></div>
+    <nav>
+      <a href="#how">How it works</a>
+      <a href="#snacks">Snacks</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="pill">TWO PLAYERS · ONE DINNER</div>
+    <h1>Can't decide what's for dinner?<br><span>Play for it.</span></h1>
+    <p>Who Eats What is a two-player dinner game. Each of you picks a healthy dinner, you face off in a quick mini-game, and the winner's dinner is what's for dinner tonight.</p>
+    <div class="coming">🍽️ Coming soon to Google Play</div>
+  </div>
+
+  <section id="how">
+    <h2><span class="emoji">🎮</span>How it works</h2>
+    <p class="sub">Three steps, about a minute, no more "I don't know, what do you want?"</p>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>Pick your dinner</h3>
+        <p>Each player picks a healthy recipe from today's menu on their own phone. The menu changes every day, and every dish shows its real price up front.</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>Play a mini-game</h3>
+        <p>Pick a game — Tic Tac Toe, Penalty Kicks, Tap Battle, Chess, and more. Pick the same dinner and it's a match, no game needed.</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3>Winner's dinner wins</h3>
+        <p>The winning recipe's ingredients become a simple checklist that sends you to Walmart to grab everything for pickup. Dinner: decided.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="snacks">
+    <h2><span class="emoji">🍿</span>Feeling Hungry?</h2>
+    <p class="sub">There's a separate snack round, too.</p>
+    <div class="card">
+      <p>Tap <strong>Feeling Hungry</strong> and play a quick game for a snack — ice cream, chips, cookies, the good stuff. Everything is ready-to-eat, nothing to cook. <strong>Winner picks the snack, loser pays.</strong> Pick the same snack and you split it — and split the cost.</p>
+      <p>Your partner gets a tap-to-join invite on their phone, even if the app is closed. Once you're paired, you stay paired — no codes, no setup every night.</p>
+    </div>
+  </section>
+
+  <section id="more">
+    <h2><span class="emoji">🏆</span>The little extras</h2>
+    <div class="card">
+      <p><strong>Weekly Cup</strong> — keep score all week and see who's really been winning dinner. <strong>Rematch button</strong> on every result, because somebody always wants a rematch. And a <strong>free mystery dinner</strong> sudden-death round when you both want a surprise.</p>
+      <p>The app is free, with light ads. That's it — simple on purpose.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Who Eats What — created by Jeremy Silva</p>
+  <p>Questions? <a href="mailto:silvajeremy998@gmail.com">silvajeremy998@gmail.com</a> · <a href="privacy.html">Privacy Policy</a></p>
+</footer>
+
+</body>
+</html>
